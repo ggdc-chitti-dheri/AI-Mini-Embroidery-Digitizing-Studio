@@ -157,7 +157,7 @@ def groq_design_advice(prompt, fabric):
             "https://api.groq.com/openai/v1/chat/completions",
             headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
             json={
-                "model": "llama-3.3-70b-versatile",
+                "model": "openai/gpt-oss-120b",
                 "messages": [
                     {"role": "system", "content": "You are an embroidery design assistant. Give practical, concise design guidance. Do not claim to create machine-ready DST/PES files."},
                     {"role": "user", "content": f"Fabric: {fabric}. Design request: {prompt}. Suggest motif layout, thread colours, and suitable stitch types."}
