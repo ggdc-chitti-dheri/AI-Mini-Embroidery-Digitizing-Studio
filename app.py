@@ -7,7 +7,7 @@ st.set_page_config(page_title="AI Embroidery Studio", page_icon="🧵", layout="
 st.title("🧵 AI Mini Embroidery Digitizing Studio")
 st.caption("Use Groq AI to create embroidery vector artwork from a description or your own sketch.")
 
-MODEL = "qwen/qwen3.8-27b"
+MODEL = "openai/gpt-oss-120b"
 API_URL = "https://api.groq.com/openai/v1/chat/completions"
 
 def api_key():
